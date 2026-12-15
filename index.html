@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>نور المسلم PRO — نور يرافق يومك</title>
+<meta name="description" content="تطبيق نور المسلم للأندرويد: القرآن الكريم، مواقيت الصلاة، الأذكار والسبحة، اتجاه القبلة والتاريخ الهجري.">
+<meta name="theme-color" content="#06261c">
+<meta property="og:title" content="نور المسلم PRO">
+<meta property="og:description" content="نور يرافق يومك — حمّل التطبيق الآن.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌙</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@700&family=Cairo:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header class="nav" id="nav">
+  <a class="brand" href="#top"><span class="moon">☪</span> نور المسلم</a>
+  <nav>
+    <a href="#features">المميزات</a>
+    <a href="#screens">لقطات</a>
+    <a href="#about">عن التطبيق</a>
+    <a href="#download">التنزيل</a>
+  </nav>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="glow g1"></div><div class="glow g2"></div>
+    <div class="hero-inner">
+      <div class="badge">الإصدار <span data-v="version"></span></div>
+      <h1 class="logo">نور المسلم</h1>
+      <p class="tagline">نور يرافق يومك</p>
+      <p class="lead">مصحف، مواقيت صلاة، أذكار، قبلة وتاريخ هجري — في تطبيق واحد لأندرويد.</p>
+      <div class="cta">
+        <a class="btn gold" href="#" data-apk id="btnDownload" download>⬇ تنزيل التطبيق</a>
+        <a class="btn ghost" href="#" data-apk id="btnUpdate">⟳ تحديث التطبيق</a>
+      </div>
+      <p class="meta">آخر تحديث: <span data-v="date"></span></p>
+    </div>
+  </section>
+
+  <section id="features" class="sec">
+    <h2>مميزات التطبيق</h2>
+    <div class="grid">
+      <article class="card"><div class="ic">📖</div><h3>القرآن الكريم</h3><p>المصحف الشريف للقراءة في أي وقت.</p></article>
+      <article class="card"><div class="ic">🕌</div><h3>مواقيت الصلاة</h3><p>مواقيت الصلوات الخمس بحسب موقعك.</p></article>
+      <article class="card"><div class="ic">📿</div><h3>الأذكار والسبحة الإلكترونية</h3><p>أذكار يومية وسبحة رقمية للعدّ.</p></article>
+      <article class="card"><div class="ic">🧭</div><h3>اتجاه القبلة</h3><p>بوصلة تحدد اتجاه الكعبة المشرفة.</p></article>
+      <article class="card"><div class="ic">📅</div><h3>التاريخ الهجري والميلادي</h3><p>التاريخان معًا في مكان واحد.</p></article>
+    </div>
+    <div class="today" aria-live="polite">
+      <span>اليوم:</span> <strong id="hijri"></strong> <i>•</i> <strong id="greg"></strong>
+    </div>
+  </section>
+
+  <section id="screens" class="sec alt">
+    <h2>جولة داخل نور المسلم</h2>
+    <p class="shots-intro">شاهد أهم شاشات التطبيق ومميزاته قبل التحميل.</p>
+    <div class="shots" id="shots"></div>
+  </section>
+
+  <section id="about" class="sec">
+    <h2>عن التطبيق والمطوّر</h2>
+    <div class="about">
+      <p>«نور المسلم» تطبيق أندرويد يجمع احتياجات المسلم اليومية في واجهة عربية هادئة وسهلة الاستخدام، ليرافقك في صلاتك وقراءتك وأذكارك.</p>
+      <p>تطوير: <strong>Abdo zaher</strong></p>
+    </div>
+  </section>
+
+  <section id="download" class="sec alt center">
+    <h2>جاهز للبدء؟</h2>
+    <p class="lead">الإصدار <span data-v="version"></span> — آخر تحديث <span data-v="date"></span></p>
+    <div class="cta">
+      <a class="btn gold" href="#" data-apk download>⬇ تنزيل التطبيق</a>
+      <a class="btn ghost" href="#" data-apk>⟳ تحديث التطبيق</a>
+      <button class="btn ghost" id="share" type="button">⤴ مشاركة الموقع</button>
+    </div>
+    <p class="note">للتحديث: حمّل أحدث إصدار وثبّته. يُفضّل التأكد من توافق التوقيع ونسخة التطبيق قبل التحديث.</p>
+    <p class="note small">قد يطلب أندرويد السماح بالتثبيت من مصدر خارجي عند تثبيت ملف APK.</p>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="brand"><span class="moon">☪</span> نور المسلم</div>
+  <div class="links" id="links"></div>
+  <p>© <span id="year"></span> نور المسلم — جميع الحقوق محفوظة للمطوّر Abdo zaher</p>
+</footer>
+<div class="toast" id="toast" role="status"></div>
+<script src="assets/app.js"></script>
+</body>
+</html>
