@@ -2,7 +2,7 @@
 const CONFIG = {
   version: "1.0",              // رقم الإصدار
   updated: "2026-12-16",       // تاريخ آخر تحديث (YYYY-MM-DD)
-  apkUrl: "https://www.mediafire.com/file/azbklp1d57vht8y/Noor-Almuslim.apk/file",
+  apkUrl: "https://www.mediafire.com/file/8jjmsjhcru2ajtr/Noor_AlMuslim.apk/file",
   screenshots: [
     { file: "home.jpg", title: "الرئيسية", desc: "واجهة نور المسلم ومواقيت الصلاة" },
     { file: "prayer-alerts.jpg", title: "تنبيهات الصلاة", desc: "تحكم في تنبيهات الصلاة والتذكير" },
